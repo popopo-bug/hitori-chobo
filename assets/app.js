@@ -994,7 +994,7 @@
       const set = new Set(hits);
       items.forEach((it) => (it.hidden = !!q && !set.has(+it.dataset.i)));
       groups.forEach((gr) => (gr.hidden = !!q && !gr.querySelector('.km-item:not([hidden])')));
-      count.textContent = q ? hits.length + '件' : K.DICT.length + '語';
+      count.textContent = q ? '見つかった言葉：' + hits.length + '件' : '収録：' + K.DICT.length + '語';
       if (!q) {
         best.innerHTML = '';
         return;
